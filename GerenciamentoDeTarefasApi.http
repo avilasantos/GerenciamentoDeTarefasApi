@@ -1,0 +1,6 @@
+@GerenciamentoDeTarefasApi_HostAddress = http://localhost:5276
+
+GET {{GerenciamentoDeTarefasApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

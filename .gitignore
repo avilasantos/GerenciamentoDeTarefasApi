@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+
+*.csproj.user
+appsettings.Development.json
+Properties/serviceDependencies.local.json
+Properties/serviceDependencies.local.json.user
